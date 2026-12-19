@@ -1,1 +1,0 @@
-Extract and upload all files and folders to GitHub repository root. Cloudflare Workers Git integration: build command empty, deploy command npx wrangler deploy, root directory repository root. Test /api/health-news after deployment. Live feed not tested.
