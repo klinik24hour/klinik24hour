@@ -1,0 +1,1 @@
+Deploy the extracted folder through a Cloudflare Pages Git integration or Wrangler CLI (npx wrangler pages deploy .). Dashboard drag-and-drop does not deploy Pages Functions. The /api/health-news function retrieves Google News RSS headlines. Local HTML preview cannot fetch the live feed. No sample headlines are fabricated.
